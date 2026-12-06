@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1600" viewBox="0 0 1440 1600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="130" y1="80" x2="1360" y2="1500" gradientUnits="userSpaceOnUse"><stop stop-color="#D5D6C3"/><stop offset=".58" stop-color="#E9E6D8"/><stop offset="1" stop-color="#C5C9B6"/></linearGradient>
+    <linearGradient id="jar" x1="540" y1="570" x2="890" y2="1180" gradientUnits="userSpaceOnUse"><stop stop-color="#D7C79C"/><stop offset=".35" stop-color="#B79758"/><stop offset="1" stop-color="#806438"/></linearGradient>
+    <linearGradient id="label" x1="595" y1="760" x2="833" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#F7F4E9"/><stop offset="1" stop-color="#E6E0CC"/></linearGradient>
+    <filter id="blur" x="361" y="399" width="747" height="928" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="32"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1440v1600H0z"/>
+  <path d="M0 1250c298-114 503-66 718 6 258 87 486 35 722-104v448H0v-350Z" fill="#C8CCB9" fill-opacity=".64"/>
+  <circle cx="1095" cy="332" r="238" fill="#F2EDDE" fill-opacity=".6"/>
+  <g stroke="#667A5A" stroke-linecap="round">
+    <path d="M330 1216c41-290 77-558 204-842" stroke-width="9"/>
+    <path d="M456 736c-134-76-196-181-182-316 131 17 221 106 244 263m-202-111 168 144" fill="#708366" stroke-width="6"/>
+    <path d="M388 931c-131-44-217-130-253-260 130-16 237 49 302 187m-234-68 193 91" fill="#879375" stroke-width="6"/>
+    <path d="M1094 1236c-32-275-62-508-187-765" stroke-width="9"/>
+    <path d="M981 788c126-72 188-174 183-306-130 21-215 111-234 266m188-118-164 145" fill="#748768" stroke-width="6"/>
+    <path d="M1041 973c121-44 198-128 229-253-122-14-213 53-270 185m210-71-171 88" fill="#8E997B" stroke-width="6"/>
+  </g>
+  <ellipse cx="731" cy="1209" rx="330" ry="89" fill="#263428" fill-opacity=".26" filter="url(#blur)"/>
+  <path d="M330 1215h770l-83 210H413l-83-210Z" fill="#DFDACA"/>
+  <path d="M414 1220h608l-30 47H445l-31-47Z" fill="#F2EDDD"/>
+  <rect x="548" y="528" width="336" height="644" rx="82" fill="url(#jar)"/>
+  <rect x="579" y="557" width="30" height="553" rx="15" fill="#F3E2B8" fill-opacity=".32"/>
+  <rect x="578" y="438" width="276" height="128" rx="23" fill="#183D30"/>
+  <path d="M599 473h234m-234 21h234m-234 21h234" stroke="#779078" stroke-opacity=".45" stroke-width="3"/>
+  <rect x="584" y="704" width="264" height="296" rx="7" fill="url(#label)"/>
+  <path d="M630 758h171" stroke="#C3A45E" stroke-width="3"/>
+  <text x="716" y="810" fill="#173D30" text-anchor="middle" font-family="Georgia,serif" font-size="34" letter-spacing="6">ARIVYA</text>
+  <text x="716" y="843" fill="#637B51" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="5">AYURVEDA</text>
+  <path d="M651 876h130" stroke="#C3A45E" stroke-width="2"/>
+  <text x="716" y="917" fill="#3F4A3C" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">HERBAL</text>
+  <text x="716" y="940" fill="#3F4A3C" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">ESSENTIALS</text>
+  <path d="M716 958v28m-17-13 17 13 17-13" stroke="#72836A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="501" cy="1213" r="31" fill="#9A7444"/>
+  <circle cx="1088" cy="1194" r="23" fill="#BEA45D"/>
+  <circle cx="1129" cy="1217" r="16" fill="#D4BF7D"/>
+  <path d="M284 1244c-36-68-38-126-7-175 52 42 68 93 47 153m-37-111 30 88m27-381 30 82m-50 74 40 77" stroke="#506E4D" stroke-width="6" stroke-linecap="round"/>
+</svg>

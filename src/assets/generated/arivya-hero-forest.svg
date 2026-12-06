@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1100" viewBox="0 0 2400 1100" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="186" y1="0" x2="2265" y2="1114" gradientUnits="userSpaceOnUse"><stop stop-color="#284837"/><stop offset=".6" stop-color="#183A2E"/><stop offset="1" stop-color="#10271F"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(-541 554 -572 -558 2006 363)" gradientUnits="userSpaceOnUse"><stop stop-color="#637A58" stop-opacity=".62"/><stop offset="1" stop-color="#203E30" stop-opacity="0"/></radialGradient>
+    <linearGradient id="amber" x1="1743" y1="273" x2="2053" y2="849" gradientUnits="userSpaceOnUse"><stop stop-color="#C8944D"/><stop offset=".45" stop-color="#8E592E"/><stop offset="1" stop-color="#563920"/></linearGradient>
+    <linearGradient id="label" x1="1788" y1="520" x2="2017" y2="703" gradientUnits="userSpaceOnUse"><stop stop-color="#F4F0E0"/><stop offset="1" stop-color="#E2DBC6"/></linearGradient>
+    <linearGradient id="gold" x1="1796" y1="0" x2="1994" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#97733D"/><stop offset=".5" stop-color="#E0C783"/><stop offset="1" stop-color="#9C7741"/></linearGradient>
+    <filter id="shadow" x="1454" y="174" width="828" height="859" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="31"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h2400v1100H0z"/>
+  <path fill="url(#glow)" d="M0 0h2400v1100H0z"/>
+  <circle cx="1993" cy="235" r="263" fill="#D9C789" fill-opacity=".08"/>
+  <path d="M0 827c419-98 673-23 934 43 350 88 676 45 973-56 178-61 343-64 493-18v304H0V827Z" fill="#122D24"/>
+  <path d="M1671 856c-157-169-182-337-85-502 159 107 209 274 137 456" fill="#62795A"/>
+  <path d="M1709 843c-67-190-98-326-129-464m65 114 154 48m-174 43 148 50m-165 42 129 42" stroke="#C7D0B9" stroke-width="7" stroke-linecap="round"/>
+  <path d="M2211 856c-143-140-169-287-85-438 146 92 197 238 133 405" fill="#78896D"/>
+  <path d="M2240 837c-65-175-94-301-124-423m59 108 140 40m-160 39 134 47m-148 37 116 38" stroke="#CED6C2" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="1902" cy="901" rx="377" ry="74" fill="#000" fill-opacity=".38" filter="url(#shadow)"/>
+  <path d="M1464 851h873l-68 150h-737l-68-150Z" fill="#736F5E"/>
+  <path d="M1548 856h708l-23 40h-662l-23-40Z" fill="#A79F82"/>
+  <rect x="1755" y="302" width="314" height="550" rx="57" fill="url(#amber)"/>
+  <rect x="1778" y="321" width="22" height="495" rx="11" fill="#F7D189" fill-opacity=".26"/>
+  <rect x="1820" y="222" width="184" height="117" rx="17" fill="#24332A"/>
+  <rect x="1803" y="184" width="217" height="61" rx="13" fill="url(#gold)"/>
+  <path d="M1817 201h188m-188 16h188" stroke="#66502E" stroke-opacity=".5" stroke-width="3"/>
+  <rect x="1788" y="465" width="248" height="234" rx="4" fill="url(#label)"/>
+  <path d="M1827 498h169" stroke="#C1A35E" stroke-width="3"/>
+  <text x="1912" y="547" fill="#173D30" text-anchor="middle" font-family="Georgia,serif" font-size="31" letter-spacing="6">ARIVYA</text>
+  <text x="1912" y="576" fill="#637B51" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" letter-spacing="4">AYURVEDA</text>
+  <path d="M1849 602h126" stroke="#C1A35E" stroke-width="2"/>
+  <text x="1912" y="643" fill="#3C493D" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">BOTANICAL</text>
+  <text x="1912" y="665" fill="#3C493D" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">OIL</text>
+  <path d="M1888 729c16-29 32-29 48 0m-24-21v39" stroke="#718064" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1698" cy="850" r="25" fill="#C19D58"/>
+  <circle cx="1719" cy="833" r="16" fill="#D8C17B"/>
+  <path d="M1478 859c-50-47-67-103-48-167 62 25 89 76 77 152m-60-122 71 92" stroke="#91A083" stroke-width="7" stroke-linecap="round"/>
+</svg>
